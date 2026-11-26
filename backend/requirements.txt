@@ -1,0 +1,9 @@
+﻿fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+Pillow>=10.0
+numpy>=1.24
+# --- test ---
+pytest>=8.0
+httpx>=0.27
+# --- tuá»³ chá»n: WordNet cho Ä‘á»“ng nghÄ©a tiáº¿ng Anh (pip install nltk, rá»“i python -m nltk.downloader wordnet)

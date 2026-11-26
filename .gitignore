@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+node_modules/
+backend/storage/*
+!backend/storage/.gitkeep
+.venv/
+.env
+test.txt
+note.md
+augmented_*.json
